@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"/>
+<title>SCP財団 / サイト本部 — 戦略OPS</title>
+<meta name="viewport" content="width=1440"/>
+<link rel="stylesheet" href="src/styles.css"/>
+<style>
+  /* World-level animations */
+  @keyframes radarSpin {
+    from { transform: translateZ(40px) rotateX(35deg) rotateZ(0deg); }
+    to   { transform: translateZ(40px) rotateX(35deg) rotateZ(360deg); }
+  }
+  @keyframes pumpRock {
+    0%, 100% { transform: translateZ(30px) rotate(-6deg); }
+    50% { transform: translateZ(30px) rotate(6deg); }
+  }
+  @keyframes gearSpin {
+    from { transform: translateZ(22px) rotate(0deg); }
+    to   { transform: translateZ(22px) rotate(360deg); }
+  }
+  body { background:
+    repeating-linear-gradient(45deg, #1a1a1a 0 24px, #2a2a2a 24px 48px) !important;
+  }
+</style>
+
+<!-- Speaker notes (none for prototype) -->
+
+<!-- Pinned React + Babel -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js"
+  integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L"
+  crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js"
+  integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm"
+  crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js"
+  integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y"
+  crossorigin="anonymous"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- Tweaks shell + panel host protocol -->
+  <script type="text/babel" src="src/tweaks-panel.jsx"></script>
+
+  <!-- Data -->
+  <script type="text/babel" src="src/data.jsx"></script>
+
+  <!-- Iso 3D buildings -->
+  <script type="text/babel" src="src/iso-buildings.jsx"></script>
+
+  <!-- 2D top-down buildings -->
+  <script type="text/babel" src="src/building-2d.jsx"></script>
+
+  <!-- Wasteland decorations -->
+  <script type="text/babel" src="src/wasteland.jsx"></script>
+
+  <!-- UI panels -->
+  <script type="text/babel" src="src/ui-panels.jsx"></script>
+
+  <!-- App entry -->
+  <script type="text/babel" src="src/app.jsx"></script>
+</body>
+</html>
